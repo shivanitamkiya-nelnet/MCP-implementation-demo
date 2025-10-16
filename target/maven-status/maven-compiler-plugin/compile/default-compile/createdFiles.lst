@@ -1,9 +1,0 @@
-com/example/grocerylist/GroceryListApplication.class
-com/example/grocerylist/mcp/prompts/GroceryPrompts.class
-com/example/grocerylist/controller/GroceryController$GroceryStats.class
-com/example/grocerylist/mcp/tools/GroceryTools.class
-com/example/grocerylist/controller/GroceryController.class
-com/example/grocerylist/mcp/resources/GroceryResources.class
-com/example/grocerylist/model/GroceryItem.class
-com/example/grocerylist/service/GroceryService.class
-com/example/grocerylist/mcp/McpServerController.class
